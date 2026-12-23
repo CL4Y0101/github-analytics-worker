@@ -1,0 +1,515 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T00:11:42Z",
+  "total_jobs": 72,
+  "successful_jobs": 72,
+  "failed_jobs": 0,
+  "success_rate": 100.0,
+  "average_duration_ms": 348.28,
+  "results": [
+    {
+      "job_id": 1,
+      "metric": "commits",
+      "value": 114,
+      "status": "success",
+      "duration_ms": 227
+    },
+    {
+      "job_id": 2,
+      "metric": "pull_requests",
+      "value": 138,
+      "status": "success",
+      "duration_ms": 569
+    },
+    {
+      "job_id": 3,
+      "metric": "issues",
+      "value": 98,
+      "status": "success",
+      "duration_ms": 131
+    },
+    {
+      "job_id": 4,
+      "metric": "stars",
+      "value": 162,
+      "status": "success",
+      "duration_ms": 443
+    },
+    {
+      "job_id": 5,
+      "metric": "forks",
+      "value": 166,
+      "status": "success",
+      "duration_ms": 365
+    },
+    {
+      "job_id": 6,
+      "metric": "workflow_runs",
+      "value": 130,
+      "status": "success",
+      "duration_ms": 390
+    },
+    {
+      "job_id": 7,
+      "metric": "commits",
+      "value": 78,
+      "status": "success",
+      "duration_ms": 338
+    },
+    {
+      "job_id": 8,
+      "metric": "pull_requests",
+      "value": 99,
+      "status": "success",
+      "duration_ms": 116
+    },
+    {
+      "job_id": 9,
+      "metric": "issues",
+      "value": 161,
+      "status": "success",
+      "duration_ms": 117
+    },
+    {
+      "job_id": 10,
+      "metric": "stars",
+      "value": 136,
+      "status": "success",
+      "duration_ms": 329
+    },
+    {
+      "job_id": 11,
+      "metric": "forks",
+      "value": 153,
+      "status": "success",
+      "duration_ms": 448
+    },
+    {
+      "job_id": 12,
+      "metric": "workflow_runs",
+      "value": 67,
+      "status": "success",
+      "duration_ms": 568
+    },
+    {
+      "job_id": 13,
+      "metric": "commits",
+      "value": 127,
+      "status": "success",
+      "duration_ms": 551
+    },
+    {
+      "job_id": 14,
+      "metric": "pull_requests",
+      "value": 124,
+      "status": "success",
+      "duration_ms": 567
+    },
+    {
+      "job_id": 15,
+      "metric": "issues",
+      "value": 118,
+      "status": "success",
+      "duration_ms": 315
+    },
+    {
+      "job_id": 16,
+      "metric": "stars",
+      "value": 86,
+      "status": "success",
+      "duration_ms": 183
+    },
+    {
+      "job_id": 17,
+      "metric": "forks",
+      "value": 109,
+      "status": "success",
+      "duration_ms": 233
+    },
+    {
+      "job_id": 18,
+      "metric": "workflow_runs",
+      "value": 135,
+      "status": "success",
+      "duration_ms": 431
+    },
+    {
+      "job_id": 19,
+      "metric": "commits",
+      "value": 133,
+      "status": "success",
+      "duration_ms": 516
+    },
+    {
+      "job_id": 20,
+      "metric": "pull_requests",
+      "value": 119,
+      "status": "success",
+      "duration_ms": 445
+    },
+    {
+      "job_id": 21,
+      "metric": "issues",
+      "value": 111,
+      "status": "success",
+      "duration_ms": 335
+    },
+    {
+      "job_id": 22,
+      "metric": "stars",
+      "value": 60,
+      "status": "success",
+      "duration_ms": 344
+    },
+    {
+      "job_id": 23,
+      "metric": "forks",
+      "value": 156,
+      "status": "success",
+      "duration_ms": 504
+    },
+    {
+      "job_id": 24,
+      "metric": "workflow_runs",
+      "value": 132,
+      "status": "success",
+      "duration_ms": 411
+    },
+    {
+      "job_id": 25,
+      "metric": "commits",
+      "value": 142,
+      "status": "success",
+      "duration_ms": 188
+    },
+    {
+      "job_id": 26,
+      "metric": "pull_requests",
+      "value": 113,
+      "status": "success",
+      "duration_ms": 470
+    },
+    {
+      "job_id": 27,
+      "metric": "issues",
+      "value": 118,
+      "status": "success",
+      "duration_ms": 511
+    },
+    {
+      "job_id": 28,
+      "metric": "stars",
+      "value": 92,
+      "status": "success",
+      "duration_ms": 361
+    },
+    {
+      "job_id": 29,
+      "metric": "forks",
+      "value": 102,
+      "status": "success",
+      "duration_ms": 408
+    },
+    {
+      "job_id": 30,
+      "metric": "workflow_runs",
+      "value": 111,
+      "status": "success",
+      "duration_ms": 405
+    },
+    {
+      "job_id": 31,
+      "metric": "commits",
+      "value": 95,
+      "status": "success",
+      "duration_ms": 436
+    },
+    {
+      "job_id": 32,
+      "metric": "pull_requests",
+      "value": 93,
+      "status": "success",
+      "duration_ms": 560
+    },
+    {
+      "job_id": 33,
+      "metric": "issues",
+      "value": 134,
+      "status": "success",
+      "duration_ms": 151
+    },
+    {
+      "job_id": 34,
+      "metric": "stars",
+      "value": 105,
+      "status": "success",
+      "duration_ms": 199
+    },
+    {
+      "job_id": 35,
+      "metric": "forks",
+      "value": 147,
+      "status": "success",
+      "duration_ms": 429
+    },
+    {
+      "job_id": 36,
+      "metric": "workflow_runs",
+      "value": 147,
+      "status": "success",
+      "duration_ms": 331
+    },
+    {
+      "job_id": 37,
+      "metric": "commits",
+      "value": 55,
+      "status": "success",
+      "duration_ms": 313
+    },
+    {
+      "job_id": 38,
+      "metric": "pull_requests",
+      "value": 138,
+      "status": "success",
+      "duration_ms": 315
+    },
+    {
+      "job_id": 39,
+      "metric": "issues",
+      "value": 120,
+      "status": "success",
+      "duration_ms": 519
+    },
+    {
+      "job_id": 40,
+      "metric": "stars",
+      "value": 84,
+      "status": "success",
+      "duration_ms": 416
+    },
+    {
+      "job_id": 41,
+      "metric": "forks",
+      "value": 119,
+      "status": "success",
+      "duration_ms": 130
+    },
+    {
+      "job_id": 42,
+      "metric": "workflow_runs",
+      "value": 123,
+      "status": "success",
+      "duration_ms": 206
+    },
+    {
+      "job_id": 43,
+      "metric": "commits",
+      "value": 84,
+      "status": "success",
+      "duration_ms": 297
+    },
+    {
+      "job_id": 44,
+      "metric": "pull_requests",
+      "value": 105,
+      "status": "success",
+      "duration_ms": 377
+    },
+    {
+      "job_id": 45,
+      "metric": "issues",
+      "value": 95,
+      "status": "success",
+      "duration_ms": 333
+    },
+    {
+      "job_id": 46,
+      "metric": "stars",
+      "value": 109,
+      "status": "success",
+      "duration_ms": 579
+    },
+    {
+      "job_id": 47,
+      "metric": "forks",
+      "value": 111,
+      "status": "success",
+      "duration_ms": 464
+    },
+    {
+      "job_id": 48,
+      "metric": "workflow_runs",
+      "value": 84,
+      "status": "success",
+      "duration_ms": 262
+    },
+    {
+      "job_id": 49,
+      "metric": "commits",
+      "value": 93,
+      "status": "success",
+      "duration_ms": 209
+    },
+    {
+      "job_id": 50,
+      "metric": "pull_requests",
+      "value": 138,
+      "status": "success",
+      "duration_ms": 461
+    },
+    {
+      "job_id": 51,
+      "metric": "issues",
+      "value": 122,
+      "status": "success",
+      "duration_ms": 186
+    },
+    {
+      "job_id": 52,
+      "metric": "stars",
+      "value": 141,
+      "status": "success",
+      "duration_ms": 433
+    },
+    {
+      "job_id": 53,
+      "metric": "forks",
+      "value": 86,
+      "status": "success",
+      "duration_ms": 135
+    },
+    {
+      "job_id": 54,
+      "metric": "workflow_runs",
+      "value": 106,
+      "status": "success",
+      "duration_ms": 344
+    },
+    {
+      "job_id": 55,
+      "metric": "commits",
+      "value": 117,
+      "status": "success",
+      "duration_ms": 158
+    },
+    {
+      "job_id": 56,
+      "metric": "pull_requests",
+      "value": 131,
+      "status": "success",
+      "duration_ms": 567
+    },
+    {
+      "job_id": 57,
+      "metric": "issues",
+      "value": 125,
+      "status": "success",
+      "duration_ms": 527
+    },
+    {
+      "job_id": 58,
+      "metric": "stars",
+      "value": 131,
+      "status": "success",
+      "duration_ms": 195
+    },
+    {
+      "job_id": 59,
+      "metric": "forks",
+      "value": 141,
+      "status": "success",
+      "duration_ms": 392
+    },
+    {
+      "job_id": 60,
+      "metric": "workflow_runs",
+      "value": 183,
+      "status": "success",
+      "duration_ms": 124
+    },
+    {
+      "job_id": 61,
+      "metric": "commits",
+      "value": 84,
+      "status": "success",
+      "duration_ms": 374
+    },
+    {
+      "job_id": 62,
+      "metric": "pull_requests",
+      "value": 129,
+      "status": "success",
+      "duration_ms": 114
+    },
+    {
+      "job_id": 63,
+      "metric": "issues",
+      "value": 163,
+      "status": "success",
+      "duration_ms": 210
+    },
+    {
+      "job_id": 64,
+      "metric": "stars",
+      "value": 87,
+      "status": "success",
+      "duration_ms": 192
+    },
+    {
+      "job_id": 65,
+      "metric": "forks",
+      "value": 118,
+      "status": "success",
+      "duration_ms": 475
+    },
+    {
+      "job_id": 66,
+      "metric": "workflow_runs",
+      "value": 152,
+      "status": "success",
+      "duration_ms": 305
+    },
+    {
+      "job_id": 67,
+      "metric": "commits",
+      "value": 128,
+      "status": "success",
+      "duration_ms": 265
+    },
+    {
+      "job_id": 68,
+      "metric": "pull_requests",
+      "value": 124,
+      "status": "success",
+      "duration_ms": 296
+    },
+    {
+      "job_id": 69,
+      "metric": "issues",
+      "value": 130,
+      "status": "success",
+      "duration_ms": 272
+    },
+    {
+      "job_id": 70,
+      "metric": "stars",
+      "value": 82,
+      "status": "success",
+      "duration_ms": 478
+    },
+    {
+      "job_id": 71,
+      "metric": "forks",
+      "value": 101,
+      "status": "success",
+      "duration_ms": 254
+    },
+    {
+      "job_id": 72,
+      "metric": "workflow_runs",
+      "value": 140,
+      "status": "success",
+      "duration_ms": 574
+    }
+  ]
+}
